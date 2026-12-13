@@ -16,6 +16,10 @@
     - [信息查询使用指南](agent_config/context/product_docs/info_query_guide.md): 包含从表单、审批和 Excel 中快速查询信息、多源数据匹配及查询结果展示。
     - [数据工厂使用指南](agent_config/context/product_docs/data_factory_guide.md): 包含数据加工处理工具、八大核心节点（横向连接、追加合并、分组汇总等）、数据同步及分析流程。
     - [办公产品学习资料汇总](agent_config/context/product_docs/learning_resources_summary.md): 包含各引擎使用说明、更新日志、答疑群信息及培训会议资料。
+    - [空间预约引擎功能说明](agent_config/context/product_docs/space_booking_guide.md): 包含空间预约的客户可感知功能与规则，按上线日期倒序。
+    - [报表引擎功能说明](agent_config/context/product_docs/report_sheet_guide.md): 包含报表引擎的客户可感知功能与规则，按上线日期倒序。
+    - [报告引擎功能说明](agent_config/context/product_docs/report_engine_guide.md): 包含报告引擎的客户可感知功能与规则，按上线日期倒序。
+    - [问卷表单功能说明](agent_config/context/product_docs/questionnaire_guide.md): 包含问卷表单的客户可感知功能与规则，按上线日期倒序。
 - **API & SDK 接口文档 (API & SDK)**
   - 路径: `agent_config/context/API&SDK/`
   - 索引内容:
